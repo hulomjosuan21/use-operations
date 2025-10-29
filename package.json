@@ -1,0 +1,33 @@
+{
+  "name": "use-operations",
+  "version": "1.0.1",
+  "description": "A React hook for managing multiple async operations with independent pending states (multi-useTransition).",
+  "main": "dist/index.cjs",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "hooks",
+    "async",
+    "state",
+    "useTransition",
+    "operations"
+  ],
+  "author": "Josuan",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/react": "^18.2.0",
+    "tsup": "^8.0.0"
+  }
+}
